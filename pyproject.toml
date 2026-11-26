@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "breakout"
+version = "1.1.0"
+description = "A neon-styled 2D Breakout arcade game built with pygame — 18 levels, animated power-ups, particle effects and screen shake."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Daniyal Aamir" }]
+dependencies = ["pygame-ce>=2.5"]
+
+[project.urls]
+Homepage = "https://github.com/daniyalaamir110/BREAKOUT"
+
+[project.scripts]
+breakout = "breakout.game:main"
+
+[tool.setuptools]
+packages = ["breakout"]
